@@ -103,7 +103,7 @@ body {
   display: block;
 }
 
-.navigation-bar .option-bar li:hover a {
+.navigation-bar .option-bar li a:hover {
   transform: translateX(10px);
   transition-duration: -4s;
 }
